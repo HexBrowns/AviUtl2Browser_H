@@ -1,4 +1,4 @@
-# AviUtl2Browser_H（ブラウザ表示）
+# AviUtl2Browser_H（ブラウザ表示_H）
 
 oov 氏の [aviutl_browser](https://github.com/oov/aviutl_browser)（AviUtl1 用、MIT）の AviUtl2 移植。
 HTML / CSS / JavaScript の表示内容をオブジェクトの画像にする。原作向けのコンテンツ（`.abc` / フォルダ、
@@ -13,7 +13,7 @@ HTML / CSS / JavaScript の表示内容をオブジェクトの画像にする�
 | `src/` | `.mod2`（Rust）。exe の起動・共有メモリ・通信（原作の bridge.dll の役） | `Script/browser/AviUtl2Browser_H.mod2` |
 | `exe/browser/` | `aviutl_browser.exe`（C++、CEF）。原作の `src/exe` に `AviUtl2Browser_H:` のコメントの箇所だけ手を入れた | `Script/browser/exe/` |
 | `scripts/browser.lua` | 原作と同じ `require("browser")` を出す互換モジュール | `Script/browser/browser.lua`（`require` は呼んだスクリプトのフォルダだけを探す） |
-| `scripts/ブラウザ表示.obj2` | 任意のコンテンツを開く汎用オブジェクト | `Script/browser/` |
+| `scripts/ブラウザ表示_H.obj2` | 任意のコンテンツを開く汎用オブジェクト | `Script/browser/` |
 | `examples/render.rs` | AviUtl2 なしで exe を動かして PNG に書く（単体確認と計測） | 配らない |
 
 ## ビルド

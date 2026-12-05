@@ -1,4 +1,4 @@
-# 導入の前に（AviUtl2Browser_H / ブラウザ表示）
+# 導入の前に（AviUtl2Browser_H / ブラウザ表示_H）
 
 このプラグインは、ブラウザー（Chromium Embedded Framework）を丸ごと同梱しています。
 **次のことを了承した上で導入してください。**

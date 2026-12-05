@@ -78,8 +78,13 @@ pub fn default_exe_path(dir: &std::path::Path) -> PathBuf {
 
 impl aviutl2::module::ScriptModule for AviUtl2BrowserModule {
     fn new(_info: aviutl2::AviUtl2Info) -> AnyResult<Self> {
+        let init_t0 = std::time::Instant::now();
         let dir = module_dir().unwrap_or_default();
-        Ok(Self { session: Mutex::new(Session::new(default_exe_path(&dir))), images: Mutex::new(HashMap::new()) })
+        let this = Self { session: Mutex::new(Session::new(default_exe_path(&dir))), images: Mutex::new(HashMap::new()) };
+        // 初期化にかかった時間をログに 1 行出す（強化デバッグ。仕様 `AI/specifications/20261012_CurveEditor_H_キーフレーム速度_spec.md` の 7.0）
+        let new_ms = init_t0.elapsed().as_secs_f64() * 1000.0;
+        aviutl2::lprintln!(info, "AviUtl2Browser_H: 初期化 {new_ms:.1} ms（new {new_ms:.1} ms）");
+        Ok(this)
     }
 
     fn plugin_info(&self) -> aviutl2::module::ScriptModuleTable {

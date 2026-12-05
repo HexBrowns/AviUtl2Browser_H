@@ -11,7 +11,7 @@
 [project]
 id = "HexBrowns.AviUtl2Browser_H"
 name = "AviUtl2Browser_H"
-version = "0.1.1"
+version = "0.2.0"
 
 # exe は CMake で 1 回だけビルドする（下の同梱物がこのグループを参照する）
 [build_group]
@@ -32,9 +32,9 @@ destination = "Script/browser/AviUtl2Browser_H.mod2"
 source = "scripts/browser.lua"
 destination = "Script/browser/browser.lua"
 
-[artifacts."ブラウザ表示.obj2"]
-source = "scripts/ブラウザ表示.obj2"
-destination = "Script/browser/ブラウザ表示.obj2"
+[artifacts."ブラウザ表示_H.obj2"]
+source = "scripts/ブラウザ表示_H.obj2"
+destination = "Script/browser/ブラウザ表示_H.obj2"
 
 [artifacts."contents/README.txt"]
 source = "scripts/contents_README.txt"

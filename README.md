@@ -1,11 +1,11 @@
-# AviUtl2Browser_H（ブラウザ表示）マニュアル
+# AviUtl2Browser_H（ブラウザ表示_H）マニュアル
 
-**AviUtl2Browser_H**（ブラウザ表示）は、HTML / CSS / JavaScriptで描いたものをAviUtl2のオブジェクトの画像にするスクリプトモジュールです。
+**AviUtl2Browser_H**（ブラウザ表示_H）は、HTML / CSS / JavaScriptで描いたものをAviUtl2のオブジェクトの画像にするスクリプトモジュールです。
 oov氏のAviUtl1用の [aviutl_browser](https://github.com/oov/aviutl_browser) をAviUtl2へ移植したものです。
 **原作向けの `.abc` やフォルダのコンテンツと、それを呼ぶスクリプトをそのまま使えます**。
 例外は下の「原作向けのコンテンツを使う」にあります。
 
-- **バージョン:** 0.1.1
+- **バージョン:** 0.2.0
 - **作者:** by HexBrowns（原作: oov）
 - **必要環境:** AviUtl2 **2.1.11** 以上、Windows 10 / 11 の 64bit 版
 
@@ -27,15 +27,18 @@ oov氏のAviUtl1用の [aviutl_browser](https://github.com/oov/aviutl_browser) �
 
 ## 導入
 
-1. [Releases](https://github.com/HexBrowns/AviUtl2Browser_H/releases) から `HexBrowns.AviUtl2Browser_H-v0.1.1.au2pkg.zip` をダウンロードし、AviUtl2のプレビューへドラッグ&ドロップする。
+1. [Releases](https://github.com/HexBrowns/AviUtl2Browser_H/releases) から `HexBrowns.AviUtl2Browser_H-v0.2.0.au2pkg.zip` をダウンロードし、AviUtl2のプレビューへドラッグ&ドロップする。
    手で置く場合は、中の `Script` フォルダをデータフォルダ `C:\ProgramData\aviutl2` へコピーする。
 2. AviUtl2を再起動する。
+
+v0.1.1 以前から入れ替える場合は、AviUtl2を終了してから `Script\browser\ブラウザ表示.obj2` を削除してください。
+オブジェクトの名前が変わりました。以前のプロジェクトでは、オブジェクトを置き直してください。
 
 導入されるのは `Script\browser\` の下だけです。
 
 | パス | 中身 |
 |---|---|
-| `Script\browser\ブラウザ表示.obj2` | 汎用のカスタムオブジェクト |
+| `Script\browser\ブラウザ表示_H.obj2` | 汎用のカスタムオブジェクト |
 | `Script\browser\browser.lua` | 原作と同じ `require("browser")` の入口 |
 | `Script\browser\AviUtl2Browser_H.mod2` | AviUtl2との受け渡し |
 | `Script\browser\exe\` | `aviutl_browser.exe` とCEFのブラウザー本体 |
@@ -45,9 +48,9 @@ oov氏のAviUtl1用の [aviutl_browser](https://github.com/oov/aviutl_browser) �
 
 ---
 
-## 使い方（ブラウザ表示）
+## 使い方（ブラウザ表示_H）
 
-1. オブジェクトの追加の **カスタムオブジェクト** から **HexScript → ブラウザ表示** を選ぶ。
+1. オブジェクトの追加の **カスタムオブジェクト** から **HexScript → ブラウザ表示_H** を選ぶ。
 2. **コンテンツ** で、`index.html` か `.abc` ファイルを選ぶ。
 3. 必要であれば **渡す文字列** に、JavaScriptへ渡す文字列を書く。
 
