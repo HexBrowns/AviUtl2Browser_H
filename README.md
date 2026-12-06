@@ -5,7 +5,7 @@ oov氏のAviUtl1用の [aviutl_browser](https://github.com/oov/aviutl_browser) �
 **原作向けの `.abc` やフォルダのコンテンツと、それを呼ぶスクリプトをそのまま使えます**。
 例外は下の「原作向けのコンテンツを使う」にあります。
 
-- **バージョン:** 0.2.0
+- **バージョン:** 0.2.1
 - **作者:** by HexBrowns（原作: oov）
 - **必要環境:** AviUtl2 **2.1.11** 以上、Windows 10 / 11 の 64bit 版
 
@@ -27,12 +27,16 @@ oov氏のAviUtl1用の [aviutl_browser](https://github.com/oov/aviutl_browser) �
 
 ## 導入
 
-1. [Releases](https://github.com/HexBrowns/AviUtl2Browser_H/releases) から `HexBrowns.AviUtl2Browser_H-v0.2.0.au2pkg.zip` をダウンロードし、AviUtl2のプレビューへドラッグ&ドロップする。
-   手で置く場合は、中の `Script` フォルダをデータフォルダ `C:\ProgramData\aviutl2` へコピーする。
+1. [Releases](https://github.com/HexBrowns/AviUtl2Browser_H/releases) から `HexBrowns.AviUtl2Browser_H-v0.2.1.au2pkg.zip` をダウンロードし、AviUtl2のプレビューへドラッグ&ドロップする。
+   手で置く場合は、中の `Script` フォルダをデータフォルダへコピーする。
+   データフォルダは、通常の導入なら `C:\ProgramData\aviutl2`、ポータブルなら `aviutl2.exe` の隣の `data` フォルダ。
 2. AviUtl2を再起動する。
 
 v0.1.1 以前から入れ替える場合は、AviUtl2を終了してから `Script\browser\ブラウザ表示.obj2` を削除してください。
 オブジェクトの名前が変わりました。以前のプロジェクトでは、オブジェクトを置き直してください。
+
+何も表示されないときは、データフォルダの `Log` にある最新の `aviutl2_*.log` を開き、`AviUtl2Browser_H` を含む行を探してください。
+v0.2.0 以前は、VC++ ランタイムの無い PC で `AviUtl2Browser_H.mod2` を読み込めませんでした。v0.2.1 で直っています。
 
 導入されるのは `Script\browser\` の下だけです。
 

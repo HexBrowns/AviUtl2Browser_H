@@ -70,7 +70,7 @@ dependencies = [
 
 [[package]]
 name = "aviutl2-browser-h"
-version = "0.2.0"
+version = "0.2.1"
 dependencies = [
  "anyhow",
  "aviutl2",

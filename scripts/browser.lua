@@ -87,7 +87,7 @@ function P.execute(params)
 
   local m = load_module(o)
   if not m then
-    local msg = "AviUtl2Browser_H.mod2 is not found (Script/browser/)"
+    local msg = "AviUtl2Browser_H.mod2 could not be loaded (missing in Script/browser/, or a required DLL such as the VC++ runtime is missing)"
     warn_once(msg)
     return false, msg
   end
